@@ -45,6 +45,7 @@ def test_evaluation_valid_and_invalid_transitions() -> None:
         transition_evaluation(EvaluationStatus.COMPLETED, EvaluationStatus.PENDING)
 
 
-def test_production_rejects_default_jwt_secret() -> None:
+def test_production_rejects_default_jwt_secret(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("JWT_SECRET", raising=False)
     with pytest.raises(ValueError, match="JWT_SECRET"):
-        Settings(app_env="production")
+        Settings(app_env="production", _env_file=None)

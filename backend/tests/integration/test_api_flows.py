@@ -17,8 +17,10 @@ from httpx import ASGITransport, AsyncClient
 
 async def _setup_app(tmp_path: Path) -> tuple[Container, AsyncClient]:
     settings = Settings(
+        _env_file=None,
         database_url="sqlite+aiosqlite:///:memory:",
         storage_dir=str(tmp_path / "resumes"),
+        llm_provider="fake",
         questions_per_session=2,
         login_max_failures=3,
     )

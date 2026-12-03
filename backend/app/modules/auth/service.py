@@ -145,6 +145,7 @@ class AuthService:
         if not await self._deps.bot_verifier.verify(bot_token, None):
             raise ValidationError("Bot verification failed")
         now = self._deps.clock.now()
+        failed_user: User | None = None
         async with self._deps.uow_factory() as uow:
             user = await uow.users.get_by_email(email.strip().lower())
             if user is None:
@@ -152,17 +153,20 @@ class AuthService:
             if user.locked_until and user.locked_until > now:
                 raise AccountLockedError("Account temporarily locked due to failed logins")
             if not self._deps.hasher.verify(password, user.password_hash):
-                await self._record_failed_login(uow, user, now)
-                raise AuthenticationError("Invalid email or password")
-            if not user.is_active:
+                failed_user = user
+            elif not user.is_active:
                 raise AuthenticationError("Account is inactive")
-            if self._deps.config.require_email_verification and not user.is_email_verified:
+            elif self._deps.config.require_email_verification and not user.is_email_verified:
                 raise EmailNotVerifiedError("Email verification required before login")
-            if user.failed_login_count > 0 or user.locked_until is not None:
-                await uow.users.update(
-                    replace(user, failed_login_count=0, locked_until=None, updated_at=now)
-                )
-            return self._deps.tokens.issue(user.id, user.role)
+            else:
+                if user.failed_login_count > 0 or user.locked_until is not None:
+                    await uow.users.update(
+                        replace(user, failed_login_count=0, locked_until=None, updated_at=now)
+                    )
+                return self._deps.tokens.issue(user.id, user.role)
+        async with self._deps.uow_factory() as uow:
+            await self._record_failed_login(uow, failed_user, now)
+        raise AuthenticationError("Invalid email or password")
 
     async def logout(self, jti: str, expires_at_ts: int) -> None:
         """Revoke the caller's JWT identifier."""
