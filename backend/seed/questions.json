@@ -1,0 +1,542 @@
+[
+  {
+    "role_track": "DEVELOPER",
+    "category": "Backend APIs",
+    "topic": "Python",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "Explain the difference between synchronous and asynchronous request handling in FastAPI.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Python trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Backend APIs",
+    "topic": "REST",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you design idempotent PUT and POST endpoints in a distributed API?",
+    "answer_guidance": "Provide a structured, concrete answer covering key REST trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Databases",
+    "topic": "PostgreSQL",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "When would you choose a composite index over single-column indexes in PostgreSQL?",
+    "answer_guidance": "Provide a structured, concrete answer covering key PostgreSQL trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Databases",
+    "topic": "Transactions",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "Explain MVCC and how PostgreSQL handles repeatable read vs serializable isolation.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Transactions trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "System Design",
+    "topic": "Caching",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "Design a cache invalidation strategy for user permissions that balances consistency and latency.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Caching trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Backend APIs",
+    "topic": "Security",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you prevent SQL injection and broken object-level authorization in REST APIs?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Security trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Frontend",
+    "topic": "React",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "What is the purpose of keys in React lists and what happens if you use array indices?",
+    "answer_guidance": "Provide a structured, concrete answer covering key React trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Frontend",
+    "topic": "State",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "Compare server-state management with TanStack Query against global client state.",
+    "answer_guidance": "Provide a structured, concrete answer covering key State trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "System Design",
+    "topic": "Scalability",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How would you scale a monolith API handling 10x traffic spikes without rewriting to microservices?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Scalability trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Algorithms",
+    "topic": "Data Structures",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "Compare time and space complexity of hash maps versus balanced binary search trees.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Data Structures trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Algorithms",
+    "topic": "Concurrency",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "Explain race conditions and how locks or atomic operations prevent them.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Concurrency trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Backend APIs",
+    "topic": "Testing",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "What is the difference between unit, contract, and integration tests?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Testing trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Behavioral",
+    "topic": "Ownership",
+    "difficulty": "MEDIUM",
+    "interview_type": "BEHAVIORAL",
+    "text": "Tell me about a time you shipped a bug to production and how you resolved and prevented it.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Ownership trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Behavioral",
+    "topic": "Collaboration",
+    "difficulty": "EASY",
+    "interview_type": "BEHAVIORAL",
+    "text": "Describe a disagreement with a teammate over an architectural choice and how you reached consensus.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Collaboration trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Behavioral",
+    "topic": "Delivery",
+    "difficulty": "HARD",
+    "interview_type": "BEHAVIORAL",
+    "text": "Tell me about a high-pressure deadline where you had to cut scope responsibly.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Delivery trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "HR",
+    "topic": "Motivation",
+    "difficulty": "EASY",
+    "interview_type": "HR",
+    "text": "What motivates you in a software engineering role and what kind of team culture helps you thrive?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Motivation trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "HR",
+    "topic": "Growth",
+    "difficulty": "MEDIUM",
+    "interview_type": "HR",
+    "text": "Where do you want to grow technically over the next two years?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Growth trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Resume",
+    "topic": "Projects",
+    "difficulty": "MEDIUM",
+    "interview_type": "RESUME_BASED",
+    "text": "Walk me through the most complex technical system on your resume and its key trade-offs.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Projects trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "Resume",
+    "topic": "Impact",
+    "difficulty": "HARD",
+    "interview_type": "RESUME_BASED",
+    "text": "Which optimization or refactoring on your resume had the largest measurable impact?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Impact trade-offs and examples."
+  },
+  {
+    "role_track": "DEVELOPER",
+    "category": "System Design",
+    "topic": "Reliability",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you design retries with exponential backoff without causing thundering herds?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Reliability trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "SQL & Data",
+    "topic": "SQL",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "Explain the difference between INNER JOIN, LEFT JOIN, and FULL OUTER JOIN with examples.",
+    "answer_guidance": "Provide a structured, concrete answer covering key SQL trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "SQL & Data",
+    "topic": "Window Functions",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do ROW_NUMBER, RANK, and DENSE_RANK differ when handling ties?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Window Functions trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "SQL & Data",
+    "topic": "Query Tuning",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How do you diagnose and optimize a slow analytical SQL query on a 100M-row table?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Query Tuning trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Statistics",
+    "topic": "Hypothesis Testing",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "Explain p-values, statistical power, and Type I vs Type II errors in A/B testing.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Hypothesis Testing trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Statistics",
+    "topic": "Metrics",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "When is median a better summary statistic than mean?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Metrics trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Product Analytics",
+    "topic": "Funnels",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "A checkout conversion rate dropped 12% week-over-week. How do you investigate the root cause?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Funnels trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Product Analytics",
+    "topic": "KPIs",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "How do you define north-star metrics versus guardrail metrics for a subscription product?",
+    "answer_guidance": "Provide a structured, concrete answer covering key KPIs trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Data Modeling",
+    "topic": "Warehousing",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "Compare star schema and snowflake schema for business intelligence reporting.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Warehousing trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Data Modeling",
+    "topic": "ETL",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How do you ensure data quality and idempotency in daily incremental pipelines?",
+    "answer_guidance": "Provide a structured, concrete answer covering key ETL trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Visualization",
+    "topic": "Dashboards",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "How do you choose between bar charts, line charts, and scatter plots for executive reporting?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Dashboards trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Statistics",
+    "topic": "Bias",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "Explain survivorship bias and Simpson paradox with a business example.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Bias trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "SQL & Data",
+    "topic": "Cohort Analysis",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How would you write a SQL query to compute 30-day user retention cohorts?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Cohort Analysis trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Behavioral",
+    "topic": "Stakeholders",
+    "difficulty": "MEDIUM",
+    "interview_type": "BEHAVIORAL",
+    "text": "Describe a time stakeholders disagreed with your data findings and how you handled it.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Stakeholders trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Behavioral",
+    "topic": "Ambiguity",
+    "difficulty": "HARD",
+    "interview_type": "BEHAVIORAL",
+    "text": "Tell me about an ambiguous business question you turned into an actionable analysis.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Ambiguity trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Behavioral",
+    "topic": "Prioritization",
+    "difficulty": "EASY",
+    "interview_type": "BEHAVIORAL",
+    "text": "How do you prioritize multiple urgent ad-hoc data requests from different teams?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Prioritization trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "HR",
+    "topic": "Communication",
+    "difficulty": "EASY",
+    "interview_type": "HR",
+    "text": "How do you explain complex statistical results to non-technical executives?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Communication trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "HR",
+    "topic": "Career",
+    "difficulty": "MEDIUM",
+    "interview_type": "HR",
+    "text": "What attracts you to data analytics and which domain interests you most?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Career trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Resume",
+    "topic": "Analysis",
+    "difficulty": "MEDIUM",
+    "interview_type": "RESUME_BASED",
+    "text": "Walk me through an analysis on your resume that directly influenced a product or business decision.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Analysis trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Resume",
+    "topic": "Tools",
+    "difficulty": "EASY",
+    "interview_type": "RESUME_BASED",
+    "text": "Which analytical tools on your resume are you strongest in and why?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Tools trade-offs and examples."
+  },
+  {
+    "role_track": "ANALYST",
+    "category": "Product Analytics",
+    "topic": "Experimentation",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How do you handle novelty effects and peeking in an online A/B experiment?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Experimentation trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Test Strategy",
+    "topic": "Fundamentals",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "Explain the test pyramid and why unit tests outnumber end-to-end tests.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Fundamentals trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Test Strategy",
+    "topic": "Risk",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you design a risk-based test plan when release time is limited?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Risk trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "API Testing",
+    "topic": "REST",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "What status codes, headers, and edge cases do you verify when testing a REST API?",
+    "answer_guidance": "Provide a structured, concrete answer covering key REST trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "API Testing",
+    "topic": "Auth",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you test RBAC, token expiration, and IDOR vulnerabilities in an API?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Auth trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Automation",
+    "topic": "Playwright",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "How do you prevent flaky end-to-end UI tests in CI pipelines?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Playwright trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Automation",
+    "topic": "Frameworks",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "Design a maintainable Page Object or Screenplay architecture for a growing web app.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Frameworks trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Performance",
+    "topic": "Load Testing",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "What is the difference between load testing, stress testing, and soak testing?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Load Testing trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Security",
+    "topic": "OWASP",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How do you test for XSS, CSRF, and broken access control in a modern web application?",
+    "answer_guidance": "Provide a structured, concrete answer covering key OWASP trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Test Design",
+    "topic": "Techniques",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "Explain boundary value analysis and equivalence partitioning with an input validation example.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Techniques trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "CI/CD",
+    "topic": "Quality Gates",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "Which automated quality gates should block a pull request merge?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Quality Gates trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Mobile & Web",
+    "topic": "Compatibility",
+    "difficulty": "EASY",
+    "interview_type": "TECHNICAL",
+    "text": "How do you approach cross-browser and responsive layout testing efficiently?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Compatibility trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Debugging",
+    "topic": "Triage",
+    "difficulty": "MEDIUM",
+    "interview_type": "TECHNICAL",
+    "text": "A bug is intermittent in production but not reproducible locally. How do you investigate?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Triage trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Behavioral",
+    "topic": "Quality Culture",
+    "difficulty": "MEDIUM",
+    "interview_type": "BEHAVIORAL",
+    "text": "Tell me about a time you pushed back on a release due to quality risks.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Quality Culture trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Behavioral",
+    "topic": "Collaboration",
+    "difficulty": "EASY",
+    "interview_type": "BEHAVIORAL",
+    "text": "How do you partner with developers early in the sprint to prevent defects?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Collaboration trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Behavioral",
+    "topic": "Incident",
+    "difficulty": "HARD",
+    "interview_type": "BEHAVIORAL",
+    "text": "Describe a severe escaped defect and how you improved test coverage afterward.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Incident trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "HR",
+    "topic": "Mindset",
+    "difficulty": "EASY",
+    "interview_type": "HR",
+    "text": "What makes a great QA engineer beyond finding bugs?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Mindset trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "HR",
+    "topic": "Growth",
+    "difficulty": "MEDIUM",
+    "interview_type": "HR",
+    "text": "How do you balance manual exploratory testing with test automation?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Growth trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Resume",
+    "topic": "Automation",
+    "difficulty": "MEDIUM",
+    "interview_type": "RESUME_BASED",
+    "text": "Walk me through a test automation framework or suite you built on your resume.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Automation trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "Resume",
+    "topic": "Impact",
+    "difficulty": "HARD",
+    "interview_type": "RESUME_BASED",
+    "text": "Share a metric or outcome from your resume showing how your testing improved release quality.",
+    "answer_guidance": "Provide a structured, concrete answer covering key Impact trade-offs and examples."
+  },
+  {
+    "role_track": "TESTER",
+    "category": "API Testing",
+    "topic": "Contracts",
+    "difficulty": "HARD",
+    "interview_type": "TECHNICAL",
+    "text": "How do contract tests protect microservices or port-adapter boundaries from regressions?",
+    "answer_guidance": "Provide a structured, concrete answer covering key Contracts trade-offs and examples."
+  }
+]
