@@ -240,9 +240,14 @@ class InterviewService:
                 and resume.ai_use_consent
                 and resume.status == ResumeStatus.ANALYZED
             ):
-                resume_summary = (
-                    str(resume.analysis.get("experience_summary", "")) or resume.raw_text
-                )
+                parts = [str(resume.analysis.get("experience_summary", "")).strip()]
+                skills = resume.analysis.get("skills") or []
+                projects = resume.analysis.get("projects") or []
+                if skills:
+                    parts.append("Skills: " + ", ".join(str(s) for s in skills[:15]))
+                if projects:
+                    parts.append("Projects: " + "; ".join(str(p) for p in projects[:5]))
+                resume_summary = "\n".join(p for p in parts if p) or resume.raw_text[:2000]
             asked_ids = await uow.interviews.list_user_asked_question_ids(user_id)
             return profile, resume_summary, asked_ids
 
@@ -267,7 +272,7 @@ class InterviewService:
                 topic=base_topic,
                 difficulty=data.difficulty,
                 interview_type=q_type,
-                resume_summary=resume_summary if q_type == InterviewType.RESUME_BASED else None,
+                resume_summary=resume_summary,
                 exclude_texts=tuple(used_texts),
             )
             chosen = await self._question_gen.generate_or_fallback(req, tuple(used_ids))
